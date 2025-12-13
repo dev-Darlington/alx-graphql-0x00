@@ -1,0 +1,17 @@
+query fetchCharacterPage{
+    characters (page: 3) {
+    info {
+      count
+      pages
+      next
+      prev
+    }
+        
+    results {
+      	id
+        name
+        status
+        image
+    }
+  }
+}
